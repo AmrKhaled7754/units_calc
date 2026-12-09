@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8">
+    <title>كالكوليتور يسوفة
+    </title>
+    <meta name="claude:search" content="أداة عربية للموبايل تحسب نقاط الكارب وجرعة الإنسولين لوجبة طفل بسكر النوع الأول من قايمة أكلات مصرية. بحث سريع بتصنيفات وآخر ما استخدمته، وحفظ وجبات مركبة، وإضافة وتعديل وحذف الأصناف، ومعادل المعلقة، وجرعة بعد الأكل للأصناف الدسمة. بتشتغل أوفلاين.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{--bg:#F6F2E9;--s:#FCFAF5;--ink:#1C1B18;--mu:#6A655A;--ln:#D8D0BF;--ac:#1F5A4C;--hv:#A4510A;--wn:#9B2C20;--hh:90px;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+        *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+        body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 'IBM Plex Sans Arabic','Noto Sans Arabic',Tahoma,'Segoe UI',system-ui,sans-serif}
+        button,input,select,textarea{font:inherit;color:inherit}
+        button{cursor:pointer;min-height:44px;border:1px solid var(--ln);background:var(--s);border-radius:8px;padding:0 14px}
+        button:disabled{opacity:.45;cursor:default}
+        button.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:600}
+        button.lk{border:0;background:none;color:var(--ac);padding:0 8px;min-height:44px;font-weight:600}
+        button.lk.dn{color:var(--wn)}
+        :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+        input,select,textarea{background:#fff;border:1px solid var(--ln);border-radius:8px;min-height:44px;padding:0 10px;width:100%}
+        textarea{padding:10px;min-height:160px;direction:ltr;font-size:13px}
+        header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+        .tabs{display:flex;gap:4px;padding:6px 10px 0}
+        .tabs button{flex:1;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font-weight:600;color:var(--mu)}
+        .tabs button.on{color:var(--ink);border-bottom-color:var(--ac)}
+        .note{font-size:12px;color:var(--mu);padding:4px 12px 6px}
+        [hidden]{display:none!important}
+        .wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1100px;margin:0 auto}
+        main{min-width:0}
+        main{padding:12px 12px 110px}
+        .warn{background:#F3E4CF;border:1px solid var(--hv);color:var(--hv);border-radius:8px;padding:8px 12px;margin-bottom:10px;font-size:14px}
+        h2{font-size:15px;margin:14px 0 6px;color:var(--mu);font-weight:600}
+        .rd{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+        .rd button{text-align:start;display:flex;flex-direction:column;justify-content:center;padding:8px 12px;min-height:56px}
+        .rd b{font-weight:600}.rd small{color:var(--mu)}
+        .chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+        .chips button{white-space:nowrap;min-height:40px;font-size:14px}
+        .chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+        .list{border-top:1px solid var(--ln)}
+        .row{display:grid;grid-template-columns:1fr auto;width:100%;text-align:start;border:0;border-bottom:1px solid var(--ln);border-radius:0;background:none;padding:8px 4px;min-height:60px}
+        .row .rn{font-weight:600}.row .rr{font-size:14px;color:var(--ac);font-weight:600;text-align:end}
+        .row .rs{font-size:13px;color:var(--mu);grid-column:1/-1}
+        .tg{font-style:normal;font-size:12px;font-weight:400;color:var(--mu);margin-inline-start:8px}.tg.hv{color:var(--hv);font-weight:600}
+        #panel{display:none}
+        body.open #panel{display:block;position:fixed;top:calc(var(--hh) + env(safe-area-inset-top,0px));bottom:0;left:0;right:0;overflow:auto;background:var(--bg);z-index:4;padding:12px 12px calc(80px + env(safe-area-inset-bottom,0px))}
+        .ph{display:flex;justify-content:space-between;align-items:center}.ph h2{margin:0;font-size:17px;color:var(--ink)}
+        .mi{padding:10px 0;border-bottom:1px solid var(--ln)}
+        .mt{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+        .mt select{width:auto;min-height:40px}
+        .mb{font-size:13px;color:var(--mu);font-variant-numeric:tabular-nums}
+        .ma{display:flex;align-items:center;gap:4px}.ma .pt{font-weight:700;margin-inline-end:auto}
+        .ma .ds{color:var(--mu);font-size:14px}
+        .hvt{color:var(--hv);font-weight:600;font-size:13px}
+        .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}.chk input{width:22px;min-height:22px;height:22px;accent-color:var(--ac)}
+        .hvbox{border:1px solid var(--hv);border-radius:8px;padding:2px 12px;margin:10px 0;color:var(--hv)}
+        .res{border:1px solid var(--ink);border-radius:8px;margin:12px 0;background:var(--s)}
+        .rb{display:flex;align-items:baseline;gap:8px;padding:10px 14px}
+        .rb .big{font-size:40px;line-height:1.1;font-weight:700;font-variant-numeric:tabular-nums}
+        .rb.aft{border-top:1px dashed var(--ink);color:var(--hv)}
+        .rb.z{color:var(--mu)}
+        .tot{font-size:14px;color:var(--mu)}
+        .sm{font-size:12.5px;color:var(--mu)}
+        .fr{display:flex;gap:8px;margin-top:10px}.fr button{flex:1}
+        #bar{position:fixed;bottom:0;left:0;right:0;background:var(--s);border-top:1px solid var(--ink);z-index:6;padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:12px;min-height:58px;width:100%;text-align:start;border-radius:0}
+        #bar .pn{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}#bar .dz{margin-inline-start:auto;text-align:end;font-weight:600;font-size:15px}
+        #bar .dz b{font-size:24px}
+        .ov{position:fixed;inset:0;background:rgba(28,27,24,.45);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+        .sh{background:var(--bg);width:100%;max-width:520px;max-height:90vh;overflow:auto;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));border-top:2px solid var(--ink);border-radius:10px 10px 0 0}
+        .sh h3{margin:0 0 2px;font-size:19px}.mu{color:var(--mu);font-size:14px;margin:2px 0}
+        .gr{display:flex;gap:8px;align-items:center;margin:12px 0 6px}.gr button{width:56px;font-size:22px;padding:0}.gr input{text-align:center;font-size:24px;font-weight:700;min-height:52px}
+        .pv{font-size:20px;font-weight:700;margin:6px 0 10px;font-variant-numeric:tabular-nums}
+        .fld{display:block;margin:10px 0;font-size:14px;color:var(--mu)}.fld input,.fld select{margin-top:3px;color:var(--ink)}
+        @media(min-width:900px){
+            .wrap{grid-template-columns:minmax(0,1fr) 400px;gap:24px;padding:0 16px}
+            main{padding:16px 0 40px}
+            #panel{display:block;position:sticky;top:calc(var(--hh) + env(safe-area-inset-top,0px));bottom:auto;align-self:start;max-height:calc(100vh - var(--hh) - 16px);overflow:auto;padding:12px 16px;margin-top:16px;border:1px solid var(--ln);border-radius:10px;background:var(--s)}
+            #bar{display:none}.sh{border-radius:10px;margin-bottom:5vh}.ov{align-items:center}
+        }
+        .sw{position:relative}.sw input{padding-inline-end:44px}.sw .x{position:absolute;inset-inline-end:2px;top:2px;width:44px;min-height:44px;border:0;background:none;font-size:24px;color:var(--mu);padding:0}
+        .sp{color:var(--ac);font-weight:600}.spx{font-size:15px;color:var(--ac);font-weight:600;min-height:22px}
+        .note{font-size:11.5px;padding:2px 12px 5px;line-height:1.4}
+        .sb{position:sticky;top:calc(var(--hh) + env(safe-area-inset-top,0px));background:var(--bg);z-index:3;padding:8px 0 6px}
+        .sb input{min-height:48px;font-size:17px}
+        .bkr{display:flex;align-items:center;gap:10px;padding-top:6px}.bkr b{font-size:18px}
+        .cg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+        .cg button{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:start;padding:8px 12px;min-height:58px}.cg small{color:var(--mu)}
+        .row{display:flex;align-items:center;gap:10px;padding:6px 4px;min-height:64px}
+        .rt{flex:1;display:flex;flex-direction:column;gap:2px}
+        .row .rr{text-align:start;font-size:14px;color:var(--ac);font-weight:600}.row.o .rr{color:var(--mu);font-weight:400}
+        .pl{flex:0 0 44px;height:44px;border:1px solid var(--ac);border-radius:8px;color:var(--ac);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:600}
+        .pbar{position:sticky;top:0;background:var(--bg);display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--ln);z-index:2}.pbar b{font-size:17px;flex:1}
+        .pe{padding:16px 0}
+        .mi1{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+        .mn{flex:1;font-weight:600}.mn select{width:100%}
+        .mp{text-align:end;min-width:70px}.mp b{font-size:26px;display:block;line-height:1.1;font-variant-numeric:tabular-nums}.mp small{display:block;color:var(--mu);font-size:12px}.mp .ds{display:block;font-size:13px;font-weight:600}
+        .ma{justify-content:flex-end}
+        .mb{font-size:13px;color:var(--mu);font-weight:400}
+        #bar{background:var(--ink);color:#fff;border-color:var(--ink);gap:14px}
+        #bar .bl{display:flex;flex-direction:column;line-height:1.25;align-items:flex-start}#bar .bl small{opacity:.75;font-size:12px}#bar .pn{font-size:21px}
+        #bar .dz{font-size:15px}#bar .dz b{font-size:26px}#bar .op{background:#fff;color:var(--ink);border-radius:8px;padding:8px 14px;font-weight:600;font-size:14px}
+        #toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom,0px));background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;z-index:7;font-size:15px;white-space:nowrap}
+        body.open{overflow:hidden}
+        body.open #panel{top:0;bottom:0;z-index:9;padding:env(safe-area-inset-top,0px) 12px 40px}
+        @media(min-width:900px){#toast{bottom:24px}.bk{display:none}body.open{overflow:auto}}
+    </style>
+</head>
+<body>
+<header><div class="tabs" id="tabs"></div><div class="note">الأرقام تقديرية، والجرعات حسب تعليمات الدكتور. الأداة بتحسب بس.</div></header>
+<div class="wrap"><main id="main"></main><aside id="panel"></aside></div>
+<button id="bar" onclick="document.body.classList.toggle('open')"></button>
+<div id="toast" hidden></div>
+<div id="sheet"></div>
+<script>
+    //CORE
+    const D=[{"i":"F001","n":"عيش بلدي","c":"مخبوزات","sd":"رغيف صغير (90 جم)","l":"n","s":"e","u":"جم","w":30.0},{"i":"F002","n":"عيش شامي","c":"مخبوزات","sd":"رغيف متوسط (60 جم)","l":"n","s":"e","u":"جم","w":25.0},{"i":"F003","n":"توست أبيض","c":"مخبوزات","sd":"شريحة (25 جم)","l":"n","s":"e","u":"جم","w":30.0},{"i":"F004","n":"توست أسمر","c":"مخبوزات","sd":"شريحة (28 جم)","l":"n","s":"e","u":"جم","w":35.0},{"i":"F005","n":"أرز أبيض مطبوخ","c":"أرز وحبوب","sd":"نصف كوب (80 جم)","l":"n","s":"e","u":"جم","w":55.0},{"i":"F006","n":"أرز أبيض نيئ","c":"أرز وحبوب","sd":"50 جم جاف","l":"n","s":"e","u":"جم","w":20.0},{"i":"F007","n":"مكرونة مسلوقة","c":"أرز وحبوب","sd":"نصف كوب (70 جم)","l":"n","s":"e","u":"جم","w":50.0},{"i":"F008","n":"مكرونة جافة","c":"أرز وحبوب","sd":"50 جم جاف","l":"n","s":"e","u":"جم","w":20.0},{"i":"F009","n":"برغل مطبوخ","c":"أرز وحبوب","sd":"نصف كوب (90 جم)","l":"n","s":"e","u":"جم","w":80.0},{"i":"F010","n":"شوفان جاف","c":"أرز وحبوب","sd":"30 جم","l":"n","s":"e","u":"جم","w":25.0},{"i":"F011","n":"بطاطس مسلوقة","c":"خضروات نشوية","sd":"ثمرة صغيرة (100 جم)","l":"n","s":"e","u":"جم","w":75.0},{"i":"F012","n":"بطاطس مشوية","c":"خضروات نشوية","sd":"100 جم","l":"n","s":"e","u":"جم","w":70.0},{"i":"F013","n":"بطاطس مقلية","c":"خضروات نشوية","sd":"100 جم","l":"n","s":"e","u":"جم","w":35.0},{"i":"F014","n":"بطاطا حلوة مسلوقة","c":"خضروات نشوية","sd":"100 جم","l":"n","s":"e","u":"جم","w":70.0},{"i":"F015","n":"ذرة مسلوقة","c":"خضروات نشوية","sd":"نصف كوب (80 جم)","l":"n","s":"e","u":"جم","w":70.0},{"i":"F016","n":"فول مدمس","c":"بقوليات","sd":"نصف كوب (85 جم)","l":"n","s":"e","u":"جم","w":75.0},{"i":"F017","n":"عدس مطبوخ","c":"بقوليات","sd":"نصف كوب (100 جم)","l":"n","s":"e","u":"جم","w":75.0},{"i":"F018","n":"حمص مسلوق","c":"بقوليات","sd":"نصف كوب (82 جم)","l":"n","s":"e","u":"جم","w":55.0},{"i":"F019","n":"فاصوليا بيضاء مطبوخة","c":"بقوليات","sd":"نصف كوب (90 جم)","l":"n","s":"e","u":"جم","w":60.0},{"i":"F020","n":"بازلاء مطبوخة","c":"بقوليات","sd":"نصف كوب (80 جم)","l":"n","s":"e","u":"جم","w":105.0},{"i":"F021","n":"تفاح","c":"فاكهة","sd":"ثمرة صغيرة (150 جم)","l":"n","s":"e","u":"جم","w":110.0},{"i":"F022","n":"موز","c":"فاكهة","sd":"ثمرة صغيرة (100 جم)","l":"n","s":"e","u":"جم","w":65.0},{"i":"F023","n":"برتقال","c":"فاكهة","sd":"ثمرة متوسطة (130 جم)","l":"n","s":"e","u":"جم","w":125.0},{"i":"F024","n":"يوسفي","c":"فاكهة","sd":"ثمرة متوسطة (90 جم)","l":"n","s":"e","u":"جم","w":115.0},{"i":"F025","n":"جوافة","c":"فاكهة","sd":"ثمرة متوسطة (100 جم)","l":"n","s":"e","u":"جم","w":105.0},{"i":"F026","n":"مانجو","c":"فاكهة","sd":"نصف ثمرة/100 جم","l":"n","s":"e","u":"جم","w":100.0},{"i":"F027","n":"عنب","c":"فاكهة","sd":"نصف كوب (75 جم)","l":"n","s":"e","u":"جم","w":85.0},{"i":"F028","n":"رمان","c":"فاكهة","sd":"نصف كوب (87 جم)","l":"n","s":"e","u":"جم","w":80.0},{"i":"F029","n":"بلح طازج","c":"فاكهة","sd":"3 حبات صغيرة (30 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F030","n":"بطيخ","c":"فاكهة","sd":"كوب مكعبات (150 جم)","l":"n","s":"e","u":"جم","w":195.0},{"i":"F031","n":"لبن بقري كامل الدسم","c":"ألبان","sd":"كوب (240 مل)","l":"n","s":"e","u":"مل","w":310.0},{"i":"F032","n":"زبادي سادة","c":"ألبان","sd":"علبة/170 جم","l":"n","s":"e","u":"جم","w":320.0},{"i":"F033","n":"زبادي يوناني سادة","c":"ألبان","sd":"170 جم","l":"v","s":"e","u":"جم","cs":6.12,"sg":170.0},{"i":"F034","n":"طماطم","c":"خضروات غير نشوية","sd":"ثمرة متوسطة (120 جم)","l":"n","s":"e","u":"جم","w":380.0},{"i":"F035","n":"خيار","c":"خضروات غير نشوية","sd":"ثمرة متوسطة (100 جم)","l":"v","s":"e","u":"جم","cs":3.6,"sg":100.0},{"i":"F036","n":"جزر","c":"خضروات غير نشوية","sd":"ثمرة متوسطة (60 جم)","l":"n","s":"e","u":"جم","w":155.0},{"i":"F037","n":"بامية مطبوخة","c":"خضروات غير نشوية","sd":"نصف كوب (80 جم)","l":"n","s":"e","u":"جم","w":200.0},{"i":"F038","n":"كوسة مطبوخة","c":"خضروات غير نشوية","sd":"نصف كوب (90 جم)","l":"v","s":"e","u":"جم","cs":2.79,"sg":90.0},{"i":"F039","n":"ملوخية مطبوخة","c":"خضروات غير نشوية","sd":"كوب (100 جم)","l":"n","s":"e","u":"جم","w":300.0},{"i":"F040","n":"خس","c":"خضروات غير نشوية","sd":"كوب مقطع (50 جم)","l":"v","s":"e","u":"جم","cs":1.45,"sg":50.0},{"i":"F041","n":"بصل","c":"خضروات غير نشوية","sd":"ثمرة صغيرة (70 جم)","l":"n","s":"e","u":"جم","w":160.0},{"i":"F042","n":"كشري مصري","c":"أكلات مصرية مركبة","sd":"طبق صغير (300 جم)","l":"n","s":"r","u":"جم","w":70.0},{"i":"F043","n":"محشي كرنب","c":"أكلات مصرية مركبة","sd":"100 جم","l":"n","s":"r","u":"جم","w":85.0},{"i":"F044","n":"محشي ورق عنب","c":"أكلات مصرية مركبة","sd":"100 جم","l":"n","s":"r","u":"جم","w":75.0},{"i":"F045","n":"مكرونة بالبشاميل","c":"أكلات مصرية مركبة","sd":"100 جم","l":"n","s":"r","u":"جم","w":80.0},{"i":"F046","n":"شوربة عدس","c":"أكلات مصرية مركبة","sd":"كوب (240 جم)","l":"n","s":"r","u":"جم","w":125.0},{"i":"F047","n":"عيش فينو","c":"مخبوزات","sd":"رغيف صغير (50 جم)","l":"n","s":"e","u":"جم","w":25.0},{"i":"F048","n":"عصير برتقال طبيعي","c":"مشروبات","sd":"نصف كوب (120 مل)","l":"n","s":"e","u":"مل","w":145.0},{"i":"F049","n":"مشروب غازي عادي","c":"مشروبات","sd":"كوب (250 مل)","l":"n","s":"e","u":"مل","w":140.0},{"i":"F050","n":"سكر أبيض","c":"حلويات وسكريات","sd":"ملعقة صغيرة (4 جم)","l":"n","s":"e","u":"مل","w":15.0},{"i":"F051","n":"عسل نحل","c":"حلويات وسكريات","sd":"ملعقة كبيرة (21 جم)","l":"n","s":"e","u":"مل","w":20.0},{"i":"F052","n":"بسبوسة","c":"حلويات وسكريات","sd":"قطعة 50 جم","l":"n","s":"r","u":"جم","w":25.0},{"i":"F053","n":"كنافة","c":"حلويات وسكريات","sd":"قطعة 60 جم","l":"n","s":"r","u":"جم","w":30.0},{"i":"F054","n":"عيش سن","c":"مخبوزات","sd":"رغيف صغير (80 جم)","l":"n","s":"e","u":"جم","w":35.0},{"i":"F055","n":"عيش شامي أسمر","c":"مخبوزات","sd":"رغيف متوسط (60 جم)","l":"n","s":"e","u":"جم","w":30.0},{"i":"F056","n":"قرص سادة","c":"مخبوزات","sd":"قطعة صغيرة (50 جم)","l":"n","s":"r","u":"جم","w":30.0},{"i":"F057","n":"بقسماط","c":"مخبوزات","sd":"قطعتان (20 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F058","n":"رقاق ناشف","c":"مخبوزات","sd":"ورقة (25 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F059","n":"عيش فتة محمص","c":"مخبوزات","sd":"100 جم","l":"n","s":"e","u":"جم","w":25.0},{"i":"F060","n":"فريك مطبوخ","c":"أرز وحبوب","sd":"نصف كوب (85 جم)","l":"n","s":"e","u":"جم","w":75.0},{"i":"F061","n":"لسان عصفور مطبوخ","c":"أرز وحبوب","sd":"نصف كوب (85 جم)","l":"n","s":"e","u":"جم","w":60.0},{"i":"F062","n":"شعرية مطبوخة","c":"أرز وحبوب","sd":"نصف كوب (80 جم)","l":"n","s":"e","u":"جم","w":55.0},{"i":"F063","n":"فشار بدون زيت","c":"أرز وحبوب","sd":"3 أكواب (24 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F064","n":"كينوا مطبوخة","c":"أرز وحبوب","sd":"نصف كوب (90 جم)","l":"n","s":"e","u":"جم","w":70.0},{"i":"F065","n":"فول سوداني","c":"مكسرات وبذور","sd":"30 جم","l":"n","s":"e","u":"جم","w":95.0},{"i":"F066","n":"لوز","c":"مكسرات وبذور","sd":"30 جم","l":"n","s":"e","u":"جم","w":70.0},{"i":"F067","n":"عين جمل","c":"مكسرات وبذور","sd":"30 جم","l":"n","s":"e","u":"جم","w":110.0},{"i":"F068","n":"لب أبيض","c":"مكسرات وبذور","sd":"30 جم","l":"n","s":"e","u":"جم","w":140.0},{"i":"F069","n":"طحينة","c":"دهون وصلصات","sd":"ملعقة كبيرة (15 جم)","l":"n","s":"e","u":"مل","w":70.0},{"i":"F070","n":"حمص بالطحينة","c":"مقبلات","sd":"ملعقتان كبيرتان (30 جم)","l":"n","s":"e","u":"مل","w":105.0},{"i":"F071","n":"طعمية مصرية","c":"أكلات مصرية مركبة","sd":"3 أقراص صغيرة (60 جم)","l":"n","s":"r","u":"جم","w":50.0},{"i":"F072","n":"مسقعة باللحمة","c":"أكلات مصرية مركبة","sd":"100 جم","l":"n","s":"r","u":"جم","w":190.0},{"i":"F073","n":"باذنجان مقلي","c":"خضروات","sd":"100 جم","l":"n","s":"r","u":"جم","w":190.0},{"i":"F074","n":"قلقاس مطبوخ","c":"خضروات نشوية","sd":"100 جم","l":"n","s":"e","u":"جم","w":55.0},{"i":"F075","n":"فاصوليا خضراء مطبوخة","c":"خضروات غير نشوية","sd":"نصف كوب (65 جم)","l":"n","s":"e","u":"جم","w":210.0},{"i":"F076","n":"سبانخ مطبوخة","c":"خضروات غير نشوية","sd":"نصف كوب (90 جم)","l":"n","s":"e","u":"جم","w":390.0},{"i":"F077","n":"قرنبيط مطبوخ","c":"خضروات غير نشوية","sd":"كوب (125 جم)","l":"n","s":"e","u":"جم","w":370.0},{"i":"F078","n":"بروكلي مطبوخ","c":"خضروات غير نشوية","sd":"كوب (150 جم)","l":"n","s":"e","u":"جم","w":210.0},{"i":"F079","n":"فلفل أخضر","c":"خضروات غير نشوية","sd":"ثمرة متوسطة (120 جم)","l":"n","s":"e","u":"جم","w":330.0},{"i":"F080","n":"فراولة","c":"فاكهة","sd":"كوب (150 جم)","l":"n","s":"e","u":"جم","w":195.0},{"i":"F081","n":"تين طازج","c":"فاكهة","sd":"ثمرة متوسطة (50 جم)","l":"n","s":"e","u":"جم","w":80.0},{"i":"F082","n":"كمثرى","c":"فاكهة","sd":"ثمرة صغيرة (150 جم)","l":"n","s":"e","u":"جم","w":100.0},{"i":"F083","n":"خوخ","c":"فاكهة","sd":"ثمرة متوسطة (150 جم)","l":"n","s":"e","u":"جم","w":160.0},{"i":"F084","n":"برقوق","c":"فاكهة","sd":"ثمرتان صغيرتان (130 جم)","l":"n","s":"e","u":"جم","w":130.0},{"i":"F085","n":"كيوي","c":"فاكهة","sd":"ثمرة متوسطة (75 جم)","l":"n","s":"e","u":"جم","w":100.0},{"i":"F086","n":"أناناس","c":"فاكهة","sd":"كوب قطع (165 جم)","l":"n","s":"e","u":"جم","w":115.0},{"i":"F087","n":"شمام","c":"فاكهة","sd":"كوب مكعبات (160 جم)","l":"n","s":"e","u":"جم","w":185.0},{"i":"F088","n":"تمر مجفف","c":"فاكهة مجففة","sd":"حبتان صغيرتان (16 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F089","n":"زبيب","c":"فاكهة مجففة","sd":"ملعقتان كبيرتان (20 جم)","l":"n","s":"e","u":"مل","w":20.0},{"i":"F090","n":"لبن خالي الدسم","c":"ألبان","sd":"كوب (240 مل)","l":"n","s":"e","u":"مل","w":300.0},{"i":"F091","n":"لبن رايب","c":"ألبان","sd":"كوب (240 مل)","l":"n","s":"e","u":"مل","w":310.0},{"i":"F092","n":"جبنة قريش","c":"ألبان","sd":"100 جم","l":"v","s":"e","u":"جم","cs":3.4,"sg":100.0},{"i":"F093","n":"جبنة رومي","c":"ألبان","sd":"30 جم","l":"v","s":"e","u":"جم","cs":0.6,"sg":30.0},{"i":"F094","n":"جبنة بيضاء","c":"ألبان","sd":"30 جم","l":"v","s":"e","u":"جم","cs":0.75,"sg":30.0},{"i":"F095","n":"آيس كريم فانيليا","c":"حلويات","sd":"نصف كوب (66 جم)","l":"n","s":"e","u":"جم","w":65.0},{"i":"F096","n":"مهلبية","c":"حلويات","sd":"كوب صغير (150 جم)","l":"n","s":"r","u":"جم","w":90.0},{"i":"F097","n":"أرز بلبن","c":"حلويات","sd":"كوب صغير (150 جم)","l":"n","s":"r","u":"جم","w":75.0},{"i":"F098","n":"قطايف سادة","c":"حلويات","sd":"قطعة صغيرة (40 جم)","l":"n","s":"r","u":"جم","w":35.0},{"i":"F099","n":"غريبة","c":"حلويات","sd":"قطعة (20 جم)","l":"n","s":"r","u":"جم","w":25.0},{"i":"F100","n":"كحك سادة","c":"حلويات","sd":"قطعة (50 جم)","l":"n","s":"r","u":"جم","w":25.0},{"i":"F101","n":"بسكويت شاي","c":"حلويات","sd":"قطعتان (20 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F102","n":"قهوة سادة","c":"مشروبات","sd":"فنجان (60 مل)","l":"z","s":"e","u":"مل"},{"i":"F103","n":"نسكافيه 3 في 1","c":"مشروبات","sd":"ظرف (18 جم)","l":"n","s":"e","u":"جم","w":20.0},{"i":"F104","n":"عصير مانجو محلى","c":"مشروبات","sd":"كوب (240 مل)","l":"n","s":"r","u":"مل","w":125.0},{"i":"F105","n":"تمر هندي محلى","c":"مشروبات","sd":"كوب (240 مل)","l":"n","s":"r","u":"مل","w":125.0},{"i":"F106","n":"كركديه محلى","c":"مشروبات","sd":"كوب (240 مل)","l":"n","s":"r","u":"مل","w":150.0},{"i":"F107","n":"ليمون بالنعناع محلى","c":"مشروبات","sd":"كوب (240 مل)","l":"n","s":"r","u":"مل","w":150.0},{"i":"F108","n":"شوربة خضار","c":"شوربات","sd":"كوب (240 جم)","l":"n","s":"r","u":"جم","w":190.0},{"i":"F109","n":"شوربة لسان عصفور","c":"شوربات","sd":"كوب (240 جم)","l":"n","s":"r","u":"جم","w":100.0},{"i":"F110","n":"شوربة خضار بالكريمة","c":"شوربات","sd":"كوب (240 جم)","l":"n","s":"r","u":"جم","w":125.0},{"i":"F111","n":"بيتزا جبنة","c":"أكلات جاهزة","sd":"شريحة متوسطة (100 جم)","l":"n","s":"r","u":"جم","w":50.0},{"i":"F112","n":"ساندوتش شاورما فراخ","c":"أكلات جاهزة","sd":"ساندوتش متوسط (180 جم)","l":"n","s":"r","u":"جم","w":45.0},{"i":"F113","n":"ساندوتش فول","c":"أكلات جاهزة","sd":"ساندوتش متوسط (150 جم)","l":"n","s":"r","u":"جم","w":35.0},{"i":"F114","n":"ساندوتش جبنة","c":"أكلات جاهزة","sd":"ساندوتش متوسط (120 جم)","l":"n","s":"r","u":"جم","w":50.0},{"i":"F115","n":"فتة مصرية بالأرز","c":"أكلات مصرية مركبة","sd":"طبق صغير (300 جم)","l":"n","s":"r","u":"جم","w":60.0},{"i":"F116","n":"بامية بالصلصة","c":"أكلات مصرية مركبة","sd":"كوب (200 جم)","l":"n","s":"r","u":"جم","w":150.0},{"i":"F117","n":"ملوخية بالأرانب","c":"أكلات مصرية مركبة","sd":"كوب (200 جم)","l":"n","s":"r","u":"جم","w":150.0},{"i":"F118","n":"كفتة مشوية","c":"لحوم وبروتين","sd":"100 جم","l":"p","s":"e","u":"جم"},{"i":"F119","n":"فراخ مشوية","c":"لحوم وبروتين","sd":"100 جم","l":"p","s":"e","u":"جم"},{"i":"F120","n":"سمك بلطي مشوي","c":"لحوم وبروتين","sd":"100 جم","l":"p","s":"e","u":"جم"},{"i":"F121","n":"بيض مسلوق","c":"لحوم وبروتين","sd":"بيضة كبيرة (50 جم)","l":"p","s":"e","u":"جم"},{"i":"F122","n":"تونة مصفاة","c":"لحوم وبروتين","sd":"100 جم","l":"p","s":"e","u":"جم"},{"i":"F123","n":"لانشون","c":"لحوم وبروتين","sd":"شريحتان (40 جم)","l":"p","s":"e","u":"جم"},{"i":"F124","n":"كبدة إسكندراني","c":"أكلات مصرية مركبة","sd":"100 جم","l":"n","s":"r","u":"جم","w":380.0},{"i":"F125","n":"فايش","c":"مخبوزات","sd":"قطعتان صغيرتان (30 جم)","l":"n","s":"r","u":"جم","w":20.0},{"i":"F126","n":"معمول بالعجوة","c":"حلويات","sd":"قطعة متوسطة (40 جم)","l":"n","s":"r","u":"جم","w":25.0},{"i":"F127","n":"ذرة مشوية","c":"خضروات نشوية","sd":"حوالي نصف كوز متوسط؛ 100 جم حبوب مأكولة","l":"n","s":"e","u":"جم","w":70.0},{"i":"F128","n":"كيكة البرتقال","c":"حلويات","sd":"شريحة متوسطة (70 جم)","l":"n","s":"r","u":"جم","w":30.0},{"i":"F129","n":"ذرة فشار نيئة","c":"أرز وحبوب","sd":"30 جم حبوب نيئة قبل الفرقعة","l":"n","s":"e","u":"جم","w":20.0},{"i":"F130","n":"لب سوري","c":"مكسرات وبذور","sd":"قبضة صغيرة من اللب المقشر (30 جم)","l":"n","s":"e","u":"جم","w":75.0}];
+    const byId={};D.forEach(f=>byId[f.i]=f);
+    const ORIG={};D.forEach(f=>ORIG[f.i]={n:f.n,c:f.c,sd:f.sd,u:f.u,w:f.w}); // النسخة الأصلية (لزرار "رجّع الأصلي")
+    const vis=()=>D.filter(f=>!hid.includes(f.i));
+    const HEAVY0=['F111','F045','F115','F112','F013','F053','F052','F071','F125','F100'];
+    const DEF={ratio:1,inc:20,split:50,round:0,vlc:false};
+    function norm(s){return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ة/g,'ه').replace(/[ىئ]/g,'ي').replace(/ؤ/g,'و').toLowerCase().trim()}
+    // بحث: كل كلمة تكتبها لازم تكون موجودة في اسم الصنف أو الكاتيجوري (الترتيب مش مهم)
+    function mt(f,nq){const h=norm(f.n+' '+f.c);return nq.split(/\s+/).every(t=>h.includes(t))}
+    const rk=(f,nq)=>norm(f.n).startsWith(nq.split(/\s+/)[0])?0:1;
+    function pts(it,S){const f=byId[it.id];if(!f)return 0;const g=+it.g||0;
+        if(f.l==='n')return g/f.w;
+        if(f.l==='v'&&S.vlc&&f.cs)return (f.cs/15)*(g/(f.sg||g||1));
+        return 0}
+    function isHeavy(id,H){return H[id]!==undefined?H[id]:HEAVY0.includes(id)}
+    function rnd(x,S){return S.round?Math.round(x/S.round)*S.round:x}
+    function fmt(x){return String(Math.round(x*10)/10)}
+    function calc(meal,S,H,on){let tp=0,b=0,a=0,hv=false;
+        const rows=meal.map(it=>{const p=pts(it,S),d=p*S.ratio,h=isHeavy(it.id,H)&&p>0;if(h)hv=true;tp+=p;
+            let bd=d,ad=0;if(h&&on){const hd=d*(1+S.inc/100);bd=hd*S.split/100;ad=hd-bd}
+            b+=bd;a+=ad;return{it,p,d,h,bd,ad}});
+        return{rows,tp,hv,before:rnd(b,S),after:rnd(a,S)}}
+    //ENDCORE
+    // ===== معادل المعلقة (للأصناف اللي بالجرام بس) =====
+    // الشكل:  رقم الصنف:[جرام في المعلقة الواحدة, 'مليانة' أو 'مستوية']
+    // الأرقام تقريبية. عدّل الرقم أو ضيف صنف جديد هنا وهيظهر لوحده.
+    const SPOON={
+        F005:[25,'مليانة'], // أرز مطبوخ
+        F006:[15,'مليانة'], // أرز نيئ
+        F007:[20,'مليانة'], // مكرونة مسلوقة
+        F009:[25,'مليانة'], // برغل مطبوخ
+        F010:[10,'مليانة'], // شوفان جاف
+        F015:[15,'مليانة'], // ذرة مسلوقة
+        F016:[20,'مليانة'], // فول مدمس
+        F017:[20,'مليانة'], // عدس مطبوخ
+        F018:[15,'مليانة'], // حمص مسلوق
+        F019:[15,'مليانة'], // فاصوليا بيضاء
+        F020:[12,'مليانة'], // بازلاء
+        F032:[20,'مليانة'], // زبادي سادة
+        F033:[20,'مليانة'], // زبادي يوناني
+        F060:[25,'مليانة'], // فريك مطبوخ
+        F061:[25,'مليانة'], // لسان عصفور مطبوخ
+        F062:[20,'مليانة'], // شعرية مطبوخة
+        F064:[25,'مليانة'], // كينوا مطبوخة
+        F092:[20,'مليانة']  // جبنة قريش
+    };
+    function spoon(id,g){const s=SPOON[id];if(!s||!(+g>0))return '';const n=Math.round(+g/s[0]*2)/2;
+        return n<0.5?'أقل من نص معلقة أكل':`≈ ${fmt(n)} معلقة أكل ${s[1]}`}
+
+    const PROT=['F119','F120','F118','F122','F121'];
+    let S={...DEF},H={},meal=[],view='home',cat='',q='',custom=[],meals=[],hid=[],rec=[],ov={},bld=null,store=true,sh=null;
+    const $=id=>document.getElementById(id);
+    const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    try{localStorage.setItem('cx0','1');localStorage.removeItem('cx0');const r=JSON.parse(localStorage.getItem('cx1')||'null');
+        if(r){S={...DEF,...r.S};H=r.H||{};meal=r.meal||[];custom=r.custom||[];meals=r.meals||[];hid=r.hid||[];rec=r.rec||[];ov=r.ov||{};Object.keys(ov).forEach(k=>{if(byId[k])Object.assign(byId[k],ov[k])});custom.forEach(f=>{D.push(f);byId[f.i]=f})}}catch(e){store=false}
+    function save(){if(!store)return;try{localStorage.setItem('cx1',JSON.stringify({S,H,meal,custom,meals,hid,rec,ov}))}catch(e){store=false;renderMain()}}
+    const cur=()=>calc(meal,S,H,true);
+    function rule(f){if(f.l==='n')return `1 نقطة = ${f.w} ${f.u}`;if(f.l==='p')return 'بروتين - من غير نقاط';if(f.l==='z')return 'من غير نقاط';
+        return S.vlc?'كارب قليل جداً - محسوب بالحصة':'كارب قليل جداً - مش محسوب'}
+    function brk(it,p){const f=byId[it.id];return f.l==='n'?`${fmt(+it.g)} ÷ ${f.w} = ${fmt(p)} نقطة`:rule(f)}
+    function defG(f){return f.l==='n'?f.w:(f.sg||100)}
+    function nm(id){return byId[id]?byId[id].n:'؟'}
+    function renderAll(){renderTabs();renderMain();renderPanel();renderBar();hh()}
+    function hh(){document.documentElement.style.setProperty('--hh',document.querySelector('header').offsetHeight+'px')}
+    function go(v){view=v;document.body.classList.remove('open');renderAll();window.scrollTo(0,0)}
+    function renderTabs(){$('tabs').innerHTML=[['home','الوجبة'],['set','الإعدادات']].map(([v,t])=>`<button class="${view===v?'on':''}" onclick="go('${v}')">${t}</button>`).join('')}
+    function renderMain(){const w=store?'':'<div class="warn">التخزين مش شغال في المتصفح ده. الإعدادات والوجبة الحالية هيضيعوا لما تقفل الصفحة.</div>';
+        if(view==='home')renderHome(w);else renderSet(w)}
+    function renderHome(w){$('main').innerHTML=w+`<div class="fr" style="margin:0 0 8px;flex-wrap:wrap"><button class="pri" onclick="openBuild()">＋ أضف وجبة</button><button onclick="openNew()">＋ صنف جديد</button></div><div class="sb"><div class="sw"><input id="qi" type="search" placeholder="دوّر على صنف (عيش، أرز، بيتزا...)" value="${esc(q)}" oninput="q=this.value;qx();renderBody()"><button id="qx" class="x" onclick="clrQ()" aria-label="مسح البحث" ${q?'':'hidden'}>×</button></div><div class="chips" id="ch"></div><div id="bk"></div></div><div id="hb"></div>`;renderBody()}
+    function qx(){const e=$('qx');if(e)e.hidden=!q}
+    function clrQ(){q='';$('qi').value='';qx();renderBody();$('qi').focus()}
+    function setCat(c){q='';const i=$('qi');if(i)i.value='';qx();cat=c;renderBody();window.scrollTo(0,0)}
+    function foodRow(f){return `<button class="row ${f.l==='n'?'':'o'}" onclick="openItem('${f.i}')"><span class="rt"><span class="rn">${f.n}${f.s==='r'?'<i class="tg">تقديري</i>':''}${isHeavy(f.i,H)?'<i class="tg hv">دسم</i>':''}</span><span class="rr">${rule(f)}</span></span><span class="pl">+</span></button>`}
+    function renderBody(){const b=$('hb'),k=$('bk');if(!b)return;const nq=norm(q);
+        {const cl=[...new Set([...(meals.length?['الوجبات']:[]),...vis().map(f=>f.c)])];
+            $('ch').innerHTML=['',...cl].map(c=>`<button class="${!nq&&cat===c?'on':''}" data-c="${esc(c)}" onclick="setCat(this.dataset.c)">${c||'الكل'}</button>`).join('')}
+        if(nq||cat){const ml=meals.filter(m=>nq?norm(m.n).includes(nq):cat==='الوجبات');const l=vis().filter(f=>nq?mt(f,nq):f.c===cat).sort((a,b)=>rk(a,nq)-rk(b,nq));
+            k.innerHTML='';
+            b.innerHTML=`<div class="list">${(l.length+ml.length)?ml.map(mealRow).join('')+l.map(foodRow).join(''):'<p class="mu">مفيش صنف بالاسم ده. جرّب كلمة تانية أو اختار من التصنيفات.</p>'}</div>`}
+        else{k.innerHTML='';const cats=[...new Set([...(meals.length?['الوجبات']:[]),...vis().map(f=>f.c)])];
+            const rc=rec.filter(id=>byId[id]&&!hid.includes(id));
+            b.innerHTML=(rc.length?`<h2>آخر ما استخدمته</h2><div class="chips">${rc.map(id=>`<button onclick="openItem('${id}')">${byId[id].n}</button>`).join('')}</div>`:'')+`<h2>الأصناف حسب النوع</h2><div class="cg">${cats.map(c=>`<button data-c="${c}" onclick="cat=this.dataset.c;renderBody();window.scrollTo(0,0)"><b>${c}</b><small>${c==='الوجبات'?meals.length+' وجبة':vis().filter(f=>f.c===c).length+' صنف'}</small></button>`).join('')}</div>`}}
+    let tt;function toast(m){const e=$('toast');e.textContent=m;e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,1600)}
+    // ===== زرار "أضف صنف": بيفتح كل الأصناف المتاحة مع بحث =====
+    function openFoods(){sheet(`<h3>كل الأصناف</h3><input id="fq" type="search" placeholder="دوّر على صنف..." oninput="listFoods()"><div class="list" id="fl"></div><div class="fr"><button onclick="closeSheet()">إغلاق</button></div>`);listFoods()}
+    function listFoods(){const nq=norm($('fq').value);$('fl').innerHTML=meals.filter(m=>!nq||norm(m.n).includes(nq)).map(mealRow).join('')+vis().filter(f=>!nq||mt(f,nq)).map(foodRow).join('')}
+    // ===== تعديل بيانات صنف (الاسم / الكاتيجوري / الوصف / الوحدة / 1 نقطة = كام) =====
+    function openEdit(id){const f=byId[id],cats=[...new Set(D.map(x=>x.c))];
+        sheet(`<h3>تعديل: ${esc(f.n)}</h3>
+ <label class="fld">الاسم<input id="en" value="${esc(f.n)}"></label>
+ <label class="fld">الكاتيجوري<select id="ec">${cats.map(c=>`<option ${c===f.c?'selected':''}>${esc(c)}</option>`).join('')}</select></label>
+ <label class="fld">أو كاتيجوري جديد (اختياري)<input id="ec2"></label>
+ <label class="fld">وصف الحصة<input id="ed" value="${esc(f.sd||'')}"></label>
+ <label class="fld">الوحدة<select id="eu"><option ${f.u==='جم'?'selected':''}>جم</option><option ${f.u==='مل'?'selected':''}>مل</option></select></label>
+ ${f.l==='n'?`<label class="fld">1 نقطة = كام (${f.u})؟<input id="ew" type="number" inputmode="decimal" min="1" value="${f.w}"></label>`:'<p class="sm">الصنف ده بيتحسب بالحصة أو من غير نقاط، فمفيش "1 نقطة = كام".</p>'}
+ <p class="sm" id="ee"></p>
+ <div class="fr"><button onclick="closeSheet()">إلغاء</button>${!f.custom&&ov[id]?`<button onclick="resetEdit('${id}')">رجّع الأصلي</button>`:''}<button class="pri" onclick="doEdit('${id}')">حفظ</button></div>`)}
+    function doEdit(id){const f=byId[id],n=$('en').value.trim(),w=f.l==='n'?+$('ew').value:f.w;
+        if(!n||(f.l==='n'&&!(w>0))){$('ee').textContent='اكتب الاسم و"1 نقطة = كام" بشكل صحيح.';return}
+        Object.assign(f,{n,c:$('ec2').value.trim()||$('ec').value,sd:$('ed').value.trim(),u:$('eu').value,w});
+        if(!f.custom)ov[id]={n:f.n,c:f.c,sd:f.sd,u:f.u,w:f.w};
+        closeSheet();cat=f.c;q='';view='home';save();renderAll();toast('اتحفظ التعديل')}
+    function resetEdit(id){Object.assign(byId[id],ORIG[id]);delete ov[id];closeSheet();save();renderAll()}
+
+    // ===== حذف صنف من الكاتيجوري (الأصلي بيتخبّى وبيرجع من الإعدادات، اللي ضفته انت بيتمسح) =====
+    function ask(t,m,js){sheet(`<h3>${esc(t)}</h3><p class="mu">${m}</p><div class="fr"><button onclick="closeSheet()">لأ</button><button class="pri" style="background:var(--wn);border-color:var(--wn)" onclick="${js}">امسح</button></div>`)}
+    function delFood(id){const f=byId[id];ask('مسح "'+f.n+'" من القايمة؟',f.custom?'مش هينفع ترجعه.':'هيتشال من القايمة وتقدر ترجّعه من الإعدادات.',"doDel('"+id+"')")}
+    function doDel(id){if(byId[id].custom){delCustom(id);return}
+        if(!hid.includes(id))hid.push(id);meal=meal.filter(x=>x.id!==id);closeSheet();save();renderAll()}
+
+    // ===== الوجبات المحفوظة (كاتيجوري "الوجبات"): أكتر من صنف مع بعض ونقاطها جاهزة =====
+    function mealPts(m){return m.items.reduce((a,x)=>a+pts(x,S),0)}
+    function mealRow(m){return `<button class="row" onclick="openSavedMeal('${m.id}')"><span class="rt"><span class="rn">${esc(m.n)}<i class="tg">وجبة</i></span><span class="rr">${fmt(mealPts(m))} نقطة</span><span class="rs">${m.items.map(x=>nm(x.id)+' '+fmt(x.g)).join('، ')}</span></span><span class="pl">+</span></button>`}
+    function openSavedMeal(id){const m=meals.find(x=>x.id===id);if(!m)return;
+        sheet(`<h3>${esc(m.n)}</h3><div class="pv">${fmt(mealPts(m))} نقطة</div>${m.items.map(x=>{const f=byId[x.id],sp=spoon(x.id,x.g);return `<div class="mi"><b>${f.n}</b><div class="mb">${fmt(x.g)} ${f.u} · ${brk(x,pts(x,S))}${sp?' · '+sp:''}</div></div>`}).join('')}
+ <div class="fr"><button class="lk dn" onclick="delMeal('${id}')">حذف الوجبة</button><button onclick="closeSheet()">إغلاق</button><button class="pri" onclick="addSavedMeal('${id}')">أضف للوجبة الحالية</button></div>`)}
+    function addSavedMeal(id){const m=meals.find(x=>x.id===id);m.items.forEach(x=>meal.push({id:x.id,g:x.g}));closeSheet();save();renderAll();toast('اتضافت: '+m.n)}
+    function delMeal(id){ask('مسح الوجبة؟','مش هينفع ترجعها.',"doDelMeal('"+id+"')")}
+    function doDelMeal(id){meals=meals.filter(m=>m.id!==id);closeSheet();save();renderAll()}
+    // بناء وجبة جديدة: اسم + أصناف بالجرامات
+    function openBuild(){bld={name:'',items:[]};
+        sheet(`<h3>وجبة جديدة</h3><label class="fld">اسم الوجبة<input id="bn" placeholder="مثلاً: أرز + فراخ + بطاطس" oninput="bld.name=this.value"></label>
+ <div id="bi"></div><div class="pv" id="bt"></div>
+ <label class="fld">ضيف صنف<input id="bq" type="search" placeholder="دوّر على صنف..." oninput="bsrch()"></label>
+ <div class="list" id="bs" style="max-height:32vh;overflow:auto"></div><p class="sm" id="be"></p>
+ <div class="fr"><button onclick="closeSheet()">إلغاء</button><button class="pri" onclick="doBuild()">حفظ الوجبة</button></div>`);bdraw();bsrch()}
+    function bdraw(){$('bi').innerHTML=bld.items.map((x,i)=>{const f=byId[x.id];return `<div class="mi"><div class="mi1"><div class="mn">${f.n}</div><div class="ma" style="gap:6px"><input type="number" inputmode="decimal" min="0" step="5" value="${x.g}" style="width:90px" oninput="bg(${i},this.value)"><span>${f.u}</span><button class="lk dn" onclick="bdel(${i})">حذف</button></div></div><div class="mb" id="bp${i}"></div></div>`}).join('');btot()}
+    function bg(i,v){bld.items[i].g=+v||0;btot()}
+    function btot(){let t=0;bld.items.forEach((x,i)=>{const p=pts(x,S);t+=p;const e=$('bp'+i);if(e)e.textContent=brk(x,p)});$('bt').textContent=bld.items.length?'إجمالي النقاط: '+fmt(t):'لسه مضفتش أصناف'}
+    function bdel(i){bld.items.splice(i,1);bdraw()}
+    function badd(id){bld.items.push({id,g:defG(byId[id])});bdraw()}
+    function bsrch(){const nq=norm($('bq').value);$('bs').innerHTML=vis().filter(f=>!nq||mt(f,nq)).map(f=>`<button class="row ${f.l==='n'?'':'o'}" onclick="badd('${f.i}')"><span class="rt"><span class="rn">${f.n}</span><span class="rr">${rule(f)}</span></span><span class="pl">+</span></button>`).join('')}
+    function doBuild(){const items=bld.items.filter(x=>x.g>0).map(x=>({id:x.id,g:x.g}));
+        if(!bld.name.trim()||!items.length){$('be').textContent='اكتب اسم الوجبة وضيف صنف واحد على الأقل بكمية.';return}
+        meals.push({id:'M'+uid(),n:bld.name.trim(),items});closeSheet();cat='الوجبات';q='';view='home';save();renderAll();toast('اتحفظت: '+bld.name.trim())}
+
+    // ===== إضافة صنف جديد بإيدك وحطه في الكاتيجوري =====
+    function openNew(){const cats=[...new Set(vis().map(f=>f.c))];
+        sheet(`<h3>صنف جديد</h3>
+ <label class="fld">الاسم<input id="nn" placeholder="مثلاً: كورن فليكس"></label>
+ <label class="fld">الكاتيجوري<select id="nc">${cats.map(c=>`<option>${esc(c)}</option>`).join('')}</select></label>
+ <label class="fld">أو اكتب كاتيجوري جديد (اختياري)<input id="nc2"></label>
+ <label class="fld">الوحدة<select id="nu"><option>جم</option><option>مل</option></select></label>
+ <label class="fld">1 نقطة = كام (جم أو مل)؟<input id="nw" type="number" inputmode="decimal" min="1" placeholder="مثلاً 30"></label>
+ <label class="fld">وصف الحصة (اختياري)<input id="nd" placeholder="مثلاً: كوب (40 جم)"></label>
+ <label class="chk"><input type="checkbox" id="nh">صنف دسم</label>
+ <p class="sm" id="ne"></p>
+ <div class="fr"><button onclick="closeSheet()">إلغاء</button><button class="pri" onclick="doNew()">حفظ الصنف</button></div>`)}
+    function doNew(){const n=$('nn').value.trim(),w=+$('nw').value,c=$('nc2').value.trim()||$('nc').value;
+        if(!n||!(w>0)){$('ne').textContent='اكتب الاسم و"1 نقطة = كام".';return}
+        const f={i:'C'+uid(),n,c,sd:$('nd').value.trim(),l:'n',s:'e',u:$('nu').value,w,custom:true};
+        D.push(f);byId[f.i]=f;custom.push(f);if($('nh').checked)H[f.i]=true;
+        closeSheet();cat=c;q='';view='home';save();renderAll();toast('اتضاف: '+n)}
+    function delCustom(id){const i=D.findIndex(f=>f.i===id);if(i>=0)D.splice(i,1);delete byId[id];delete H[id];
+        custom=custom.filter(f=>f.i!==id);meal=meal.filter(x=>x.id!==id);meals.forEach(m=>m.items=m.items.filter(x=>x.id!==id));meals=meals.filter(m=>m.items.length);closeSheet();save();renderAll()}
+    function renderPanel(){const r=cur(),p=$('panel');
+        let h=`<div class="pbar"><button class="lk bk" onclick="document.body.classList.remove('open')">رجوع</button><b>الوجبة الحالية</b>${meal.length?'<button class="lk dn" onclick="clearMeal()">مسح الكل</button>':''}</div>`;
+        if(!meal.length){p.innerHTML=h+'<p class="mu pe">الوجبة فاضية. اختار صنف من القايمة.</p>';return}
+        h+=`<div class="res"><div class="rb"><span>قبل الأكل:</span><b class="big">${fmt(r.before)}</b><span>وحدة</span></div>
+ ${r.hv?`<div class="rb aft ${r.after?'':'z'}"><span>بعد الأكل:</span><b class="big">${fmt(r.after)}</b><span>وحدة</span></div>`:''}</div>
+ <div class="tot">إجمالي النقاط: <b>${fmt(r.tp)}</b> × النسبة ${S.ratio}</div>`;
+        h+=`<h2>الأصناف (${meal.length})</h2>`;
+        r.rows.forEach((x,i)=>{const f=byId[x.it.id];
+            const name=x.it.slot?`<select onchange="swap(${i},this.value)">${PROT.map(id=>`<option value="${id}" ${id===x.it.id?'selected':''}>${nm(id)}</option>`).join('')}</select>`:`<span>${f.n}${f.s==='r'?'<i class="tg">تقديري</i>':''}</span>`;
+            h+=`<div class="mi"><div class="mi1"><div class="mn">${name}<div class="mb">${f.l==='n'?brk(x.it,x.p)+' ('+f.u+')':fmt(+x.it.g)+' '+f.u+' · '+brk(x.it,x.p)}</div>${spoon(x.it.id,x.it.g)?`<div class="mb sp">${spoon(x.it.id,x.it.g)}</div>`:''}</div>
+  <div class="mp"><b>${fmt(x.p)}</b><small>نقطة</small><span class="ds">جرعة ${fmt(x.bd+x.ad)}</span>${x.h?'<span class="hvt">دسم</span>':''}</div></div>
+  <div class="ma"><button class="lk" onclick="openItem('${x.it.id}',${i})">تعديل الكمية</button><button class="lk dn" onclick="delIt(${i})">حذف</button></div></div>`});
+        p.innerHTML=h}
+    function renderBar(){const r=cur();$('bar').innerHTML=meal.length?`<span class="bl"><small>الوجبة (${meal.length})</small><b class="pn">${fmt(r.tp)} نقطة</b></span><span class="dz">قبل <b>${fmt(r.before)}</b>${r.after?` + بعد <b>${fmt(r.after)}</b>`:''} وحدة</span><span class="op">افتح</span>`:'<span class="bl"><small>الوجبة فاضية</small><b>اختار صنف أو وجبة جاهزة</b></span>'}
+    function clearMeal(){meal=[];save();renderAll()}
+    function delIt(i){meal.splice(i,1);save();renderAll()}
+    function swap(i,id){meal[i].id=id;save();renderAll()}
+    function sheet(h){$('sheet').innerHTML=`<div class="ov" onclick="if(event.target===this)closeSheet()"><div class="sh">${h}</div></div>`}
+    function closeSheet(){$('sheet').innerHTML='';sh=null}
+    function openItem(id,idx=-1){const f=byId[id];sh={id,idx,g:idx>=0?+meal[idx].g:defG(f)};
+        sheet(`<h3>${f.n}</h3><p class="mu">${f.sd}</p><p class="mu"><b style="color:var(--ac)">${rule(f)}</b></p>${SPOON[id]?`<p class="mu">1 معلقة أكل ${SPOON[id][1]} ≈ ${SPOON[id][0]} جم (تقريبي)</p>`:''}
+ <div class="gr"><button onclick="stp(-5)" aria-label="أقل">−</button><input id="gi" type="number" inputmode="decimal" step="5" min="0" value="${sh.g}" oninput="gin()"><span>${f.u}</span><button onclick="stp(5)" aria-label="أكتر">+</button></div>
+ <div class="pv" id="pv"></div><div class="spx" id="sps"></div>
+ ${f.l==='n'?`<label class="chk"><input type="checkbox" ${isHeavy(id,H)?'checked':''} onchange="H['${id}']=this.checked;save();renderBody();renderPanel();renderBar()">صنف دسم (جرعته بتتزود)</label>`:''}
+ <div style="display:flex;flex-wrap:wrap;gap:4px"><button class="lk" onclick="openEdit('${id}')">تعديل بيانات الصنف</button><button class="lk dn" onclick="delFood('${id}')">حذف الصنف من القايمة</button></div>
+ <div class="fr"><button onclick="closeSheet()">إلغاء</button><button class="pri" onclick="commitItem()">${idx>=0?'حفظ':'أضف للوجبة'}</button></div>`);updPv()}
+    function gin(){sh.g=+$('gi').value||0;updPv()}
+    function stp(d){sh.g=Math.max(0,(+$('gi').value||0)+d);$('gi').value=sh.g;updPv()}
+    function updPv(){const it={id:sh.id,g:sh.g};$('pv').textContent=brk(it,pts(it,S));$('sps').textContent=spoon(sh.id,sh.g)}
+    function commitItem(){if(!(sh.g>0))return;const n=nm(sh.id),ed=sh.idx>=0;if(ed)meal[sh.idx].g=sh.g;else{meal.push({id:sh.id,g:sh.g});rec=[sh.id,...rec.filter(x=>x!==sh.id)].slice(0,10)}closeSheet();save();renderAll();toast((ed?'اتحدّث: ':'اتضاف: ')+n)}
+    function renderSet(w){$('main').innerHTML=w+`<h2>الإعدادات</h2>
+ <label class="fld">النسبة: وحدات إنسولين لكل نقطة<input id="rt" type="number" step="0.05" min="0.05" inputmode="decimal" value="${S.ratio}"></label>
+ <button onclick="ratioSheet()">حفظ النسبة</button>
+ <label class="fld">زيادة الدسم (%)<input type="number" min="0" inputmode="numeric" value="${S.inc}" onchange="S.inc=Math.max(0,+this.value||0);save();renderAll()"></label>
+ <label class="fld">نسبة الجرعة المزودة اللي تتاخد قبل الأكل (%) والباقي بعده<input type="number" min="0" max="100" inputmode="numeric" value="${S.split}" onchange="S.split=Math.min(100,Math.max(0,+this.value||0));save();renderAll()"></label>
+ <label class="fld">التقريب<select onchange="S.round=+this.value;save();renderAll()"><option value="0" ${S.round===0?'selected':''}>من غير (رقم عشري واحد)</option><option value="0.5" ${S.round===0.5?'selected':''}>0.5</option><option value="1" ${S.round===1?'selected':''}>1</option></select></label>
+ <label class="chk"><input type="checkbox" ${S.vlc?'checked':''} onchange="S.vlc=this.checked;save();renderAll()">احسب الأصناف قليلة الكارب بالحصة المكتوبة</label>
+ <h2>الأصناف الدسمة</h2><p class="mu">تقدر تغيّر أي صنف من شاشة إضافته. اللي اتغير: ${Object.keys(H).length} صنف.</p><button onclick="H={};save();renderAll()">رجّع القايمة الأصلية</button>
+ <h2>الأصناف المحذوفة</h2><p class="mu">اللي اتحذف من القايمة: ${hid.length} صنف.</p><button onclick="hid=[];save();renderAll()">رجّع الأصناف المحذوفة</button>`}
+    function ratioSheet(){const v=+$('rt').value;if(!(v>0))return;
+        sheet(`<h3>تغيير النسبة؟</h3><p class="mu">من ${S.ratio} إلى ${v} وحدة لكل نقطة. كل الجرعات هتتغير.</p><div class="fr"><button onclick="closeSheet()">إلغاء</button><button class="pri" onclick="S.ratio=${v};closeSheet();save();renderAll()">أكّد التغيير</button></div>`)}
+    addEventListener('resize',()=>{hh();renderPanel()});
+    renderAll();
+</script>
+</body>
+</html>
